@@ -1,0 +1,238 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Coastline Charge",
+  "link2": {
+    "text": "Find a charger",
+    "href": "/#network",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Connectors",
+    "href": "/#guide",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Plans",
+    "href": "/plan",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Support",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Estimate a session",
+    "href": "/#estimate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "Pick a plan by how much you drive",
+  "text3": "Enter your monthly energy and see what each sample plan would cost. The formula is on every card.",
+  "text4": "Energy you use in a month (kWh)",
+  "text5": "Enter zero or more.",
+  "text6": "A small car often uses about 15 kWh for 100 km.",
+  "image1": {
+    "src": "https://images.pexels.com/photos/36405842/pexels-photo-36405842.jpeg?auto=compress&cs=tinysrgb&w=900&h=1125&fit=crop",
+    "alt": "Hand plugging a cable into an electric car",
+    "title": null,
+    "width": 900,
+    "height": 1125,
+    "loading": "lazy"
+  },
+  "text7": "Ask us before you commit",
+  "text8": "We reply on WhatsApp with the current price and access details.",
+  "text9": "Name",
+  "text10": "Mobile number",
+  "text11": "Plan (optional)",
+  "text12": "Not sure yet",
+  "text13": "Station (optional)",
+  "text14": "No station",
+  "text15": "Connector (optional)",
+  "text16": "Not sure",
+  "text17": "Vehicle model (optional)",
+  "text18": "Preferred visit (optional)",
+  "text19": "Time (optional)",
+  "text20": "Any time",
+  "text21": "Morning",
+  "text22": "Afternoon",
+  "text23": "Evening",
+  "text24": "Energy for one session, kWh (optional)",
+  "text25": "Your question",
+  "text26": "You may contact me about this inquiry.",
+  "text27": "Keep a draft in this browser.",
+  "text28": "Continue on WhatsApp",
+  "text29": "No payment, no reservation. Read the",
+  "link8": {
+    "text": "inquiry terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text30": "and",
+  "link9": {
+    "text": "privacy policy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text31": "Ask before you drive.",
+  "link10": {
+    "text": "Message us on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text32": "A sample charging network for electric-car drivers in Bangladesh.",
+  "text33": "Drive",
+  "link11": {
+    "text": "Find a charger",
+    "href": "/#network",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Connector guide",
+    "href": "/#guide",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Estimate a session",
+    "href": "/#estimate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Plans",
+    "href": "/plan",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text34": "Support",
+  "link15": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Ask us",
+    "href": "/plan#ask",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Charging safety",
+    "href": "/policy#safety",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text35": "Contact",
+  "link20": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text36": "Example data",
+  "text37": "Indicative prices",
+  "text38": "Coastline Charge",
+  "link21": {
+    "text": "Find a charger",
+    "href": "/#network",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Connectors",
+    "href": "/#guide",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Plans",
+    "href": "/plan",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Support",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Estimate a session",
+    "href": "/#estimate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text39": "Not sure which plug? Ask us"
+}

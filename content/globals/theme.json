@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#007A68",
+    "primaryContrast": "#FFFFFF",
+    "background": "#F3F7F6",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#E3ECEA",
+    "text": "#101923",
+    "muted": "#52616B",
+    "border": "#D5E0DE"
+  },
+  "fonts": {
+    "heading": "'Red Hat Display', sans-serif",
+    "body": "'Red Hat Text', sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

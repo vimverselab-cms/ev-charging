@@ -1,0 +1,10 @@
+{
+  "siteName": "Coastline Charge",
+  "titleTemplate": "%s · Coastline Charge",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Coastline Charge",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}

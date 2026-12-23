@@ -1,0 +1,32 @@
+{
+  "title": "Coastline Charge — EV charging stations and session costs",
+  "description": "Compare EV connectors and power at example charging stations in Bangladesh, estimate a session cost in taka and ask about a charging plan.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/36405842/pexels-photo-36405842.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Coastline Charge — EV charging stations and session costs",
+    "description": "Compare EV connectors and power at example charging stations in Bangladesh, estimate a session cost in taka and ask about a charging plan.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Coastline Charge",
+    "description": "Compare EV connectors and power at example charging stations in Bangladesh, estimate a session cost in taka and ask about a charging plan.",
+    "areaServed": "Bangladesh"
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F3F7F6\">"
+  ]
+}

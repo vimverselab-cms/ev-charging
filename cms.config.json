@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "name": "Coastline Charge",
+  "siteUrl": "",
+  "contentDir": "content",
+  "blocksDir": "src/blocks"
+}

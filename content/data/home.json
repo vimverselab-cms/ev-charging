@@ -1,0 +1,271 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Coastline Charge",
+  "link2": {
+    "text": "Find a charger",
+    "href": "/#network",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Connectors",
+    "href": "/#guide",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Plans",
+    "href": "/plan",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Support",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Estimate a session",
+    "href": "/#estimate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "Know the plug before you go.",
+  "text3": "Compare connectors and power at example stations across Bangladesh, and see what a session might cost before you leave home.",
+  "text4": "Area",
+  "text5": "Anywhere",
+  "text6": "Connector",
+  "text7": "Any plug",
+  "text8": "Find a charger",
+  "text9": "What would a session cost?",
+  "text10": "AC",
+  "text11": "DC fast",
+  "text12": "Energy to add",
+  "text13": "in kWh",
+  "link8": {
+    "text": "Compare monthly plans",
+    "href": "/plan",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text14": "Indicative rate,",
+  "text15": ". The operator sets the final price.",
+  "text16": "Find a charger that fits",
+  "text17": "These stations are examples that show how the network page works. Confirm on WhatsApp before you travel.",
+  "text18": "Search",
+  "text19": "District",
+  "text20": "All districts",
+  "text21": "Connector",
+  "text22": "All connectors",
+  "text23": "Power",
+  "text24": "Any power",
+  "text25": "Up to 22 kW",
+  "text26": "23 to 60 kW",
+  "text27": "Over 60 kW",
+  "text28": "Clear",
+  "text29": "Example data, confirm before travel",
+  "text30": "A route diagram, not a map. Distances and directions are not to scale.",
+  "text31": "Four plugs you will meet",
+  "text32": "Look at the socket on your car, then match the shape.",
+  "text33": "Type 2",
+  "text34": "AC, up to 22 kW. Good for a few hours at home, work or a hotel.",
+  "text35": "CCS2",
+  "text36": "DC fast. Common on newer cars sold in Europe and South Asia.",
+  "text37": "GB/T",
+  "text38": "DC fast. Used by many cars built for the Chinese market.",
+  "text39": "CHAdeMO",
+  "text40": "DC fast. Found on some older Japanese cars.",
+  "text41": "Charge at home, top up on the road",
+  "image1": {
+    "src": "https://images.pexels.com/photos/27355839/pexels-photo-27355839.jpeg?auto=compress&cs=tinysrgb&w=1000&h=900&fit=crop",
+    "alt": "Woman holding a charging cable beside a wall charger",
+    "title": null,
+    "width": 1000,
+    "height": 900,
+    "loading": "lazy"
+  },
+  "text42": "At home",
+  "text43": "Slow and steady overnight",
+  "text44": "Needs a safe circuit fitted by an electrician",
+  "text45": "Usually the lowest cost for each kWh",
+  "image2": {
+    "src": "https://images.pexels.com/photos/32472665/pexels-photo-32472665.jpeg?auto=compress&cs=tinysrgb&w=800&h=900&fit=crop",
+    "alt": "Public charging post with a cable plugged in",
+    "title": null,
+    "width": 800,
+    "height": 900,
+    "loading": "lazy"
+  },
+  "text46": "In public",
+  "text47": "DC fast charging for longer trips",
+  "text48": "Check the connector before you travel",
+  "text49": "Move your car when you finish",
+  "text50": "Three ways to pay",
+  "text51": "Sample plans. Nothing is activated or charged on this site.",
+  "text52": "Questions drivers ask",
+  "text53": "Is the station status live?",
+  "text54": "No. Every status on this site is example data. Message us before you travel.",
+  "text55": "How is the session cost worked out?",
+  "text56": "Energy in kWh multiplied by an indicative rate. The calculation is shown under the total, and the operator sets the final price.",
+  "text57": "Will the charger fit my car?",
+  "text58": "Match the connector to the socket on your car and check your manual. We cannot promise that a charger works with every vehicle.",
+  "text59": "Why is my car slower than the rated power?",
+  "text60": "The rating is the most the charger can give. Your car, battery level and temperature all limit the speed.",
+  "text61": "Can I reserve a charger here?",
+  "text62": "No. You can ask about a station, but this site does not reserve bays or take payment.",
+  "text63": "Ask before you drive.",
+  "link9": {
+    "text": "Message us on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text64": "A sample charging network for electric-car drivers in Bangladesh.",
+  "text65": "Drive",
+  "link10": {
+    "text": "Find a charger",
+    "href": "/#network",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Connector guide",
+    "href": "/#guide",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Estimate a session",
+    "href": "/#estimate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Plans",
+    "href": "/plan",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text66": "Support",
+  "link14": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Ask us",
+    "href": "/plan#ask",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Charging safety",
+    "href": "/policy#safety",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text67": "Contact",
+  "link19": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text68": "Example data",
+  "text69": "Indicative prices",
+  "text70": "Coastline Charge",
+  "link20": {
+    "text": "Find a charger",
+    "href": "/#network",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Connectors",
+    "href": "/#guide",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Plans",
+    "href": "/plan",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Support",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Estimate a session",
+    "href": "/#estimate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text71": "Not sure which plug? Ask us"
+}

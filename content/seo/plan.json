@@ -1,0 +1,35 @@
+{
+  "title": "Charging plans — Coastline Charge",
+  "description": "Compare sample monthly EV charging plans by the energy you use and send an inquiry on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/36405842/pexels-photo-36405842.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Charging plans — Coastline Charge",
+    "description": "Compare sample monthly EV charging plans by the energy you use and send an inquiry on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "EV charging plans",
+    "provider": {
+      "@type": "Organization",
+      "name": "Coastline Charge"
+    },
+    "areaServed": "Bangladesh"
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F3F7F6\">"
+  ]
+}

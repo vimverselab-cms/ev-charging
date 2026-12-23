@@ -1,0 +1,210 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Coastline Charge",
+  "link2": {
+    "text": "Find a charger",
+    "href": "/#network",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Connectors",
+    "href": "/#guide",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Plans",
+    "href": "/plan",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Support",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Estimate a session",
+    "href": "/#estimate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "Policies",
+  "text3": "What our numbers mean, how to charge safely and what happens to your details.",
+  "text4": "Privacy",
+  "text5": "Indicative pricing",
+  "text6": "Charging safety",
+  "text7": "Inquiry terms",
+  "text8": "Privacy",
+  "text9": "The inquiry form does not send your details to a server. It puts them in a WhatsApp message that you choose to send.",
+  "text10": "In your browser",
+  "text11": "Your theme choice and recent references are stored in this browser. A draft is stored only if you tick the box, and untick to remove it.",
+  "text12": "After you message us",
+  "text13": "We use your details to answer you and to set up a plan if you ask for one. Ask us on WhatsApp to delete them.",
+  "text14": "Indicative pricing",
+  "text15": "Rates on this site are samples in Bangladeshi taka per kWh. A session estimate is energy multiplied by the rate. It leaves out parking, idle fees and tax.",
+  "text16": "The operator confirms the price before you start. A plan has no effect until we confirm it in writing.",
+  "text17": "Charging safety",
+  "text18": "Do not use a cable or plug that is damaged, wet inside or hot to touch.",
+  "text19": "Do not use household extension leads or home-made adapters.",
+  "text20": "Stop and move away if you notice smoke, sparks or a burning smell, then call the emergency number 999.",
+  "text21": "Have home chargers fitted by a qualified electrician.",
+  "text22": "Inquiry terms",
+  "text23": "An inquiry is a question, not a contract. Sending one does not reserve a charger, activate a plan or take a payment.",
+  "text24": "Station details on this site are examples. Confirm access, hours and connector type before you travel.",
+  "text25": "Ask before you drive.",
+  "link8": {
+    "text": "Message us on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text26": "A sample charging network for electric-car drivers in Bangladesh.",
+  "text27": "Drive",
+  "link9": {
+    "text": "Find a charger",
+    "href": "/#network",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Connector guide",
+    "href": "/#guide",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Estimate a session",
+    "href": "/#estimate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Plans",
+    "href": "/plan",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text28": "Support",
+  "link13": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Ask us",
+    "href": "/plan#ask",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Charging safety",
+    "href": "/policy#safety",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text29": "Contact",
+  "link18": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text30": "Example data",
+  "text31": "Indicative prices",
+  "text32": "Coastline Charge",
+  "link19": {
+    "text": "Find a charger",
+    "href": "/#network",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Connectors",
+    "href": "/#guide",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Plans",
+    "href": "/plan",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Support",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Estimate a session",
+    "href": "/#estimate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text33": "Not sure which plug? Ask us"
+}
