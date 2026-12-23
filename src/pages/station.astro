@@ -34,8 +34,8 @@ const cms = createCms(data);
     <script is:inline>
 tailwind.config = {
   darkMode: 'class',
-  corePlugins: { preflight: false, container: false },
-  theme: { extend: {
+  corePlugins: { preflight: false },
+  theme: { container: { center: true, padding: { DEFAULT: '1rem', sm: '1.5rem', lg: '2rem' } }, extend: {
     colors: { bg: 'var(--bg)', surface: 'var(--surface)', surface2: 'var(--surface-2)', ink: 'var(--text)', muted: 'var(--muted)', line: 'var(--border)', primary: 'var(--primary)', accent: 'var(--accent)' },
     fontFamily: { display: ['Red Hat Display', 'sans-serif'], body: ['Red Hat Text', 'sans-serif'] },
     borderRadius: { theme: 'var(--radius)' },
@@ -47,15 +47,15 @@ tailwind.config = {
 
 <a {...cms.field('link1', 'link', { class: "skip" })}><span data-cms-text>{cms.text('link1.text')}</span></a>
 
-<header class="site-head"><div class="wrap head-row">
+<header class="site-head"><div class="container head-row">
 <a class="logo" href="/"><svg aria-hidden="true" viewBox="0 0 40 40"><rect width="40" height="40" rx="20" fill="#101923"></rect><path d="M15 9v7M25 9v7" stroke="#C9E85A" stroke-width="3" stroke-linecap="round"></path><path d="M11 16h18v5a9 9 0 0 1-18 0z" fill="#2BD4BA"></path><path d="M20 30v5" stroke="#2BD4BA" stroke-width="3" stroke-linecap="round"></path></svg><span data-cfg="brand" {...cms.field('text1', 'text')}>{cms.text('text1')}</span></a>
 <nav class="nav" aria-label="Main"><a {...cms.field('link2', 'link')}><span data-cms-text>{cms.text('link2.text')}</span></a><a {...cms.field('link3', 'link')}><span data-cms-text>{cms.text('link3.text')}</span></a><a {...cms.field('link4', 'link')}><span data-cms-text>{cms.text('link4.text')}</span></a><a data-nav="plan" {...cms.field('link5', 'link')}><span data-cms-text>{cms.text('link5.text')}</span></a><a {...cms.field('link6', 'link')}><span data-cms-text>{cms.text('link6.text')}</span></a></nav>
 <div class="head-tools"><button type="button" class="icon-btn" data-theme-toggle="" aria-label="Switch theme"><i data-lucide="sun" class="sun"></i><i data-lucide="moon" class="moon"></i></button><a {...cms.field('link7', 'link', { class: "btn btn-primary btn-sm" })}><span data-cms-text>{cms.text('link7.text')}</span></a><button type="button" class="icon-btn menu-btn" data-open="menu" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><i data-lucide="menu"></i></button></div>
 </div></header>
 <main id="main" tabindex="-1" style="outline:none">
-<div id="station"><div class="wrap" style="min-height:70vh"></div></div>
+<div id="station"><div class="container" style="min-height:70vh"></div></div>
 </main>
-<footer class="site-foot"><div class="wrap"><div class="foot-cta"><p {...cms.field('text2', 'text')}>{cms.text('text2')}</p><a data-wa="" {...cms.field('link8', 'link', { class: "btn lime" })}><span data-cms-text>{cms.text('link8.text')}</span></a></div>
+<footer class="site-foot"><div class="container"><div class="foot-cta"><p {...cms.field('text2', 'text')}>{cms.text('text2')}</p><a data-wa="" {...cms.field('link8', 'link', { class: "btn lime" })}><span data-cms-text>{cms.text('link8.text')}</span></a></div>
 <div class="foot-grid"><div class="foot-brand"><p class="foot-name" data-cfg="brand"></p><p {...cms.field('text3', 'text')}>{cms.text('text3')}</p><div class="social"><a href="#" aria-label="Facebook"><i data-lucide="facebook" aria-hidden="true"></i></a><a href="#" aria-label="Instagram"><i data-lucide="instagram" aria-hidden="true"></i></a><a href="#" aria-label="YouTube"><i data-lucide="youtube" aria-hidden="true"></i></a><a href="https://wa.me/" data-wa="" aria-label="WhatsApp"><i data-lucide="message-circle" aria-hidden="true"></i></a></div></div>
 <nav aria-label="Drive"><h2 {...cms.field('text4', 'text')}>{cms.text('text4')}</h2><ul><li><a {...cms.field('link9', 'link')}><span data-cms-text>{cms.text('link9.text')}</span></a></li><li><a {...cms.field('link10', 'link')}><span data-cms-text>{cms.text('link10.text')}</span></a></li><li><a {...cms.field('link11', 'link')}><span data-cms-text>{cms.text('link11.text')}</span></a></li><li><a {...cms.field('link12', 'link')}><span data-cms-text>{cms.text('link12.text')}</span></a></li></ul></nav>
 <nav aria-label="Support"><h2 {...cms.field('text5', 'text')}>{cms.text('text5')}</h2><ul><li><a {...cms.field('link13', 'link')}><span data-cms-text>{cms.text('link13.text')}</span></a></li><li><a {...cms.field('link14', 'link')}><span data-cms-text>{cms.text('link14.text')}</span></a></li><li><a {...cms.field('link15', 'link')}><span data-cms-text>{cms.text('link15.text')}</span></a></li><li><a {...cms.field('link16', 'link')}><span data-cms-text>{cms.text('link16.text')}</span></a></li><li><a {...cms.field('link17', 'link')}><span data-cms-text>{cms.text('link17.text')}</span></a></li></ul></nav>
